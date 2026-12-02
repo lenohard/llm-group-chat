@@ -1,0 +1,379 @@
+#root {
+  height: 100vh;
+  width: 100vw;
+}
+
+.appShell {
+  height: 100%;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  background: #0b1020;
+  color: #e7eaf3;
+  overflow: hidden;
+}
+
+.sidebar {
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  overflow: auto;
+}
+
+.sidebarHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 12px;
+  color: rgba(231, 234, 243, 0.7);
+}
+
+.participants {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.panel {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(0, 0, 0, 0.18);
+  border-radius: 14px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.panelTitle {
+  font-weight: 800;
+}
+
+.fieldLabel {
+  font-size: 12px;
+  color: rgba(231, 234, 243, 0.7);
+  margin-bottom: 6px;
+}
+
+.fieldRow {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.fieldRowInline {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.fieldRowInlineLabel {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.checkbox {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: rgba(123, 97, 255, 0.9);
+}
+
+.input {
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 10px 12px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #e7eaf3;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.input:focus {
+  border-color: rgba(123, 97, 255, 0.6);
+}
+
+.textarea {
+  min-height: 70px;
+  resize: vertical;
+}
+
+.participantRow {
+  display: grid;
+  grid-template-columns: 34px 1fr auto;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.participantRowClickable {
+  cursor: pointer;
+}
+
+.participantRowSelected {
+  border-color: rgba(123, 97, 255, 0.55);
+  box-shadow: 0 0 0 1px rgba(123, 97, 255, 0.18) inset;
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.participantMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.participantAlias {
+  font-weight: 650;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.participantDetail {
+  font-size: 12px;
+  color: rgba(231, 234, 243, 0.7);
+}
+
+.pillButton {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.06);
+  color: #e7eaf3;
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.pillButton:hover {
+  border-color: rgba(123, 97, 255, 0.6);
+}
+
+.pillButtonDanger {
+  border-color: rgba(255, 90, 128, 0.55);
+  background: rgba(255, 90, 128, 0.12);
+}
+
+.pillButtonDanger:hover {
+  border-color: rgba(255, 90, 128, 0.85);
+}
+
+.participantActions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.main {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  height: 100%;
+  overflow: hidden;
+}
+
+.timeline {
+  padding: 18px 18px 8px;
+  overflow: auto;
+}
+
+.message {
+  display: grid;
+  grid-template-columns: 34px 1fr;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 14px;
+}
+
+.message:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.messageHeader {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.messageAlias {
+  font-weight: 700;
+}
+
+.messageTime {
+  font-size: 12px;
+  color: rgba(231, 234, 243, 0.6);
+}
+
+.messageBody {
+  margin-top: 4px;
+  line-height: 1.45;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.composer {
+  padding: 12px 18px 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(0, 0, 0, 0.15);
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+}
+
+.composerInputWrap {
+  position: relative;
+}
+
+.composerInput {
+  resize: none;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 12px 14px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #e7eaf3;
+  min-height: 46px;
+  max-height: 180px;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.composerInput:focus {
+  border-color: rgba(123, 97, 255, 0.6);
+}
+
+.mentionMenu {
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: calc(100% + 8px);
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(14, 18, 36, 0.96);
+  box-shadow:
+    0 16px 40px rgba(0, 0, 0, 0.4),
+    0 0 0 1px rgba(0, 0, 0, 0.2) inset;
+  overflow: hidden;
+}
+
+.mentionMenuHeader {
+  padding: 10px 12px;
+  font-size: 12px;
+  color: rgba(231, 234, 243, 0.7);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.mentionMenuList {
+  max-height: 220px;
+  overflow: auto;
+}
+
+.mentionItem {
+  display: grid;
+  grid-template-columns: 28px 1fr auto;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  cursor: pointer;
+}
+
+.mentionItem:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.mentionItemActive {
+  background: rgba(123, 97, 255, 0.14);
+}
+
+.mentionItemMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.mentionItemAlias {
+  font-weight: 750;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mentionItemDetail {
+  font-size: 12px;
+  color: rgba(231, 234, 243, 0.65);
+}
+
+.mentionItemKey {
+  font-size: 12px;
+  color: rgba(231, 234, 243, 0.55);
+}
+
+.sendButton {
+  border-radius: 14px;
+  border: 1px solid rgba(123, 97, 255, 0.6);
+  background: rgba(123, 97, 255, 0.18);
+  color: #e7eaf3;
+  padding: 0 16px;
+  font-weight: 700;
+}
+
+.sendButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.tagAt {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(123, 97, 255, 0.5);
+  background: rgba(123, 97, 255, 0.16);
+  font-weight: 700;
+  font-size: 0.92em;
+  cursor: pointer;
+}
+
+.tagQuote {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 0.92em;
+  cursor: pointer;
+}
+
+.emptyHint {
+  opacity: 0.65;
+  padding: 10px;
+}
